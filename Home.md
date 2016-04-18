@@ -4,13 +4,13 @@ CP is a project that utilizes Genetic Programming to evolve Parallel Cellular Ma
 
 References: Evolution of Parallel Cellular Machines (http://www.moshesipper.com/evolution-of-parallel-cellular-machines-the-cellular-programming-approach.html)
 
-**Dependencies**
+**Dependencies:**
 * OpenGl
 * Freeglut
 * Readline
 * History
 
-**Build**
+**Build:**
 
 To compile the program open a terminal and navigate to the directory which contains the tarball then execute the following commands:
 
