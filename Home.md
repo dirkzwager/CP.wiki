@@ -6,5 +6,6 @@ References: Evolution of Parallel Cellular Machines (http://www.moshesipper.com/
 
 **Dependencies**
 * OpenGl
-* Glut
+* Freeglut
 * Readline
+* history
