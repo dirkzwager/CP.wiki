@@ -8,4 +8,4 @@ References: Evolution of Parallel Cellular Machines (http://www.moshesipper.com/
 * OpenGl
 * Freeglut
 * Readline
-* history
+* History
