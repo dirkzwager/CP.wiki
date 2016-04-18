@@ -17,7 +17,7 @@ To compile the program open a terminal and navigate to the directory which conta
     tar -xvf ca.tar
     cd ca
     make
-   ./ca
+    ./ca
 
 To be able to compile the program under linux make sure opengl, freeglut and readline headers are available on your system. The readline library is used for the command interface and should be available on most popular linux distributions. 
 To be able to monitor the simulation, the opengl and freeglut libraries are used to render grafics. In order to determine if opengl is installed type 'glxinfo | grep version' in a terminal. 
